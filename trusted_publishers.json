@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": 2,
-  "issued": "2026-10-06",
+  "version": 3,
+  "issued": "2026-12-07",
   "publishers": [
     {
       "name": "Additive Atom (3MF Export)",
@@ -9,7 +9,7 @@
       "teamId": "",
       "requireNotarized": false,
       "subjectOrg": "Additive Atom LLC",
-      "issuerCA": "Microsoft ID Verified CS EOC CA",
+      "issuerCA": "Microsoft ID Verified CS",
       "revoked": false,
       "firstParty": false
     }
