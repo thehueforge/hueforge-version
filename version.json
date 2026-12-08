@@ -1,12 +1,12 @@
 {
-	"releaseVersion" : "0.9.4.4",
-	"betaVersion" : "",
-	"releaseNotes" : "<a href='https://open.substack.com/pub/hornandrhode/p/hueforge-v0944-release-notes'>Release Notes</a>",
-	"downloadUrl" :"https://shop.thehueforge.com/customer_authentication/login?return_to=%2Fapps%2Fdownload",
+	"releaseVersion": "0.9.4.5",
+	"betaVersion": "",
+	"releaseNotes": "<a href='https://devlog.thehueforge.com/p/colordrop-20-is-here'>Release Notes</a>",
+	"downloadUrl": "https://shop.thehueforge.com/customer_authentication/login?return_to=%2Fapps%2Fdownload",
 	"plugins": [
 		{
 			"name": "HugeForgePlugin",
-			"version": "1.2.0",
+			"version": "1.2.1",
 			"minApiVersion": 2,
 			"creator": "HueForge",
 			"storeURL": "https://shop.thehueforge.com/pages/hugeforge",
@@ -22,7 +22,7 @@
 		},
 		{
 			"name": "FlatForgePlugin",
-			"version": "1.2.0",
+			"version": "1.2.1",
 			"minApiVersion": 2,
 			"creator": "HueForge",
 			"storeURL": "https://shop.thehueforge.com/products/flatforge-plugin",
@@ -30,10 +30,18 @@
 		},
 		{
 			"name": "ColorDropPlugin",
-			"version": "1.1.2",
-			"minApiVersion": 2,
+			"version": "2.0.0",
+			"minApiVersion": 5,
 			"creator": "HueForge",
 			"storeURL": "https://shop.thehueforge.com/pages/colordrop-plugin",
+			"downloadUrl": "https://shop.thehueforge.com/customer_authentication/login?return_to=%2Fapps%2Fdownload"
+		},
+		{
+			"name": "AutopickerPlugin",
+			"version": "0.8.6",
+			"minApiVersion": 5,
+			"creator": "HueForge",
+			"storeURL": "https://shop.thehueforge.com/pages/filament-autopicker",
 			"downloadUrl": "https://shop.thehueforge.com/customer_authentication/login?return_to=%2Fapps%2Fdownload"
 		},
 		{
